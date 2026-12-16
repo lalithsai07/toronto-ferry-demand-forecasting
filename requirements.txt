@@ -1,0 +1,6 @@
+streamlit>=1.50
+pandas
+numpy
+scikit-learn
+plotly
+xgboost   # optional - enables the XGBoost model
